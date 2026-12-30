@@ -9,14 +9,85 @@ unified-delay: true
 profile:
   store-selected: true
 proxies:
-- name: 韩国 150-300ms c33a3f
-  type: hysteria2
-  server: 43.202.1.179
+- name: 台湾 <150ms a43a59
+  server: er8u54dh.df6h451rh.xin
   port: 443
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  sni: www.bing.com
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
   skip-cert-verify: true
-  fingerprint: 896186feb20cb7403187a45ff3bd5ddc8bfbdd419d779d55d786189d36731a69
+- type: anytls
+  name: 香港 <150ms 2bdc37
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 香港 <150ms d9ae94
+  password: admin
+  port: 8899
+  server: 47.242.19.215
+  type: socks5
+  username: admin
+- name: 荷兰 150-300ms 1b6dd7
+  type: http
+  server: 185.246.153.28
+  port: 443
+  udp: true
+  tls: true
+  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 美国 150-300ms 9df6e6
+  network: ws
+  port: 58739
+  server: x.wee.zategoo.top
+  tls: true
+  type: vmess
+  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
+  ws-opts:
+    path: /resource
+  x-toolall-mihomo: true
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: 德国 150-300ms 83a024
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- name: 美国 150-300ms 8af5b0
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 罗马尼亚 150-300ms e6dff7
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: 意大利 150-300ms b4e873
   server: 179.43.176.213
   port: 20457
@@ -35,50 +106,92 @@ proxies:
     path: /f2d4ce5dd8f8
     host: www.tecno2.it
     mode: auto
-- name: 意大利 150-300ms 9f17bb
-  server: pnldir.connectads.ir
-  port: 2054
-  type: vless
-  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
-  udp: true
+- name: 罗马尼亚 150-300ms 3e5aba
+  port: 9002
+  server: 193.176.84.29
+  skip-cert-verify: true
   tls: true
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE
-    short-id: c3d4e5f6
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-- name: 德国 150-300ms 880df2
+  type: http
+  udp: true
+- name: 罗马尼亚 150-300ms 827592
+  password: None
+  port: 9002
+  server: 193.176.84.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 荷兰 150-300ms 062bba
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 英国 150-300ms 69a5d4
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.111
+  sub_tag: A004-260618
   type: ss
-  server: 3.79.234.108
+  udp: true
+- name: 美国 150-300ms 355d33
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: 瑞士 150-300ms ad812a
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.194
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: 德国 150-300ms 9b6cc7
+  type: vmess
+  server: 188.40.20.154
+  port: 443
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
+  alterId: 0
+  cipher: auto
+- name: 德国 300-500ms 72ae29
+  type: ss
+  server: 47.245.174.186
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 土耳其 150-300ms 9146a1
-  server: 31.58.191.73
-  port: 8443
-  type: vless
-  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: tr.jokervpn.space
-  reality-opts:
-    public-key: fooDTPd2IJfplXs9JmEL-7gTSlk-CJfctsHV1307Wz0
-    short-id: 97eb99ffca4d116b
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国 300-500ms a82d02
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.200
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 德国 300-500ms cb5a5c
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.179.3
+  type: ss
 proxy-groups:
 - name: 手动选择
   type: select
   proxies:
   - 自动选择
-  - 韩国
-  - 意大利
+  - 台湾
+  - 香港
+  - 荷兰
+  - 美国
   - 德国
-  - 土耳其
+  - 罗马尼亚
+  - 意大利
+  - 英国
+  - 瑞士
 - name: 自动选择
   type: url-test
   url: https://www.google.com/generate_204
@@ -89,17 +202,31 @@ proxy-groups:
   max-failed-times: 2
   timeout: 5000
   proxies:
-  - 韩国 150-300ms c33a3f
+  - 台湾 <150ms a43a59
+  - 香港 <150ms 2bdc37
+  - 香港 <150ms d9ae94
+  - 荷兰 150-300ms 1b6dd7
+  - 美国 150-300ms 9df6e6
+  - 德国 150-300ms 83a024
+  - 美国 150-300ms 8af5b0
+  - 罗马尼亚 150-300ms e6dff7
   - 意大利 150-300ms b4e873
-  - 意大利 150-300ms 9f17bb
-  - 德国 150-300ms 880df2
-  - 土耳其 150-300ms 9146a1
-- name: 韩国
+  - 罗马尼亚 150-300ms 3e5aba
+  - 罗马尼亚 150-300ms 827592
+  - 荷兰 150-300ms 062bba
+  - 英国 150-300ms 69a5d4
+  - 美国 150-300ms 355d33
+  - 瑞士 150-300ms ad812a
+  - 德国 150-300ms 9b6cc7
+  - 德国 300-500ms 72ae29
+  - 德国 300-500ms a82d02
+  - 德国 300-500ms cb5a5c
+- name: 台湾
   type: select
   proxies:
-  - 自动切换 · 韩国
-  - 韩国 150-300ms c33a3f
-- name: 自动切换 · 韩国
+  - 自动切换 · 台湾
+  - 台湾 <150ms a43a59
+- name: 自动切换 · 台湾
   type: fallback
   url: https://www.google.com/generate_204
   expected-status: '204'
@@ -109,13 +236,112 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 韩国 150-300ms c33a3f
+  - 台湾 <150ms a43a59
+- name: 香港
+  type: select
+  proxies:
+  - 自动切换 · 香港
+  - 香港 <150ms 2bdc37
+  - 香港 <150ms d9ae94
+- name: 自动切换 · 香港
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 香港 <150ms 2bdc37
+  - 香港 <150ms d9ae94
+- name: 荷兰
+  type: select
+  proxies:
+  - 自动切换 · 荷兰
+  - 荷兰 150-300ms 1b6dd7
+  - 荷兰 150-300ms 062bba
+- name: 自动切换 · 荷兰
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 荷兰 150-300ms 1b6dd7
+  - 荷兰 150-300ms 062bba
+- name: 美国
+  type: select
+  proxies:
+  - 自动切换 · 美国
+  - 美国 150-300ms 9df6e6
+  - 美国 150-300ms 8af5b0
+  - 美国 150-300ms 355d33
+- name: 自动切换 · 美国
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 美国 150-300ms 9df6e6
+  - 美国 150-300ms 8af5b0
+  - 美国 150-300ms 355d33
+- name: 德国
+  type: select
+  proxies:
+  - 自动切换 · 德国
+  - 德国 150-300ms 83a024
+  - 德国 150-300ms 9b6cc7
+  - 德国 300-500ms 72ae29
+  - 德国 300-500ms a82d02
+  - 德国 300-500ms cb5a5c
+- name: 自动切换 · 德国
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 德国 150-300ms 83a024
+  - 德国 150-300ms 9b6cc7
+  - 德国 300-500ms 72ae29
+  - 德国 300-500ms a82d02
+  - 德国 300-500ms cb5a5c
+- name: 罗马尼亚
+  type: select
+  proxies:
+  - 自动切换 · 罗马尼亚
+  - 罗马尼亚 150-300ms e6dff7
+  - 罗马尼亚 150-300ms 3e5aba
+  - 罗马尼亚 150-300ms 827592
+- name: 自动切换 · 罗马尼亚
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 罗马尼亚 150-300ms e6dff7
+  - 罗马尼亚 150-300ms 3e5aba
+  - 罗马尼亚 150-300ms 827592
 - name: 意大利
   type: select
   proxies:
   - 自动切换 · 意大利
   - 意大利 150-300ms b4e873
-  - 意大利 150-300ms 9f17bb
 - name: 自动切换 · 意大利
   type: fallback
   url: https://www.google.com/generate_204
@@ -127,13 +353,12 @@ proxy-groups:
   hidden: true
   proxies:
   - 意大利 150-300ms b4e873
-  - 意大利 150-300ms 9f17bb
-- name: 德国
+- name: 英国
   type: select
   proxies:
-  - 自动切换 · 德国
-  - 德国 150-300ms 880df2
-- name: 自动切换 · 德国
+  - 自动切换 · 英国
+  - 英国 150-300ms 69a5d4
+- name: 自动切换 · 英国
   type: fallback
   url: https://www.google.com/generate_204
   expected-status: '204'
@@ -143,13 +368,13 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 德国 150-300ms 880df2
-- name: 土耳其
+  - 英国 150-300ms 69a5d4
+- name: 瑞士
   type: select
   proxies:
-  - 自动切换 · 土耳其
-  - 土耳其 150-300ms 9146a1
-- name: 自动切换 · 土耳其
+  - 自动切换 · 瑞士
+  - 瑞士 150-300ms ad812a
+- name: 自动切换 · 瑞士
   type: fallback
   url: https://www.google.com/generate_204
   expected-status: '204'
@@ -159,7 +384,7 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 土耳其 150-300ms 9146a1
+  - 瑞士 150-300ms ad812a
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
