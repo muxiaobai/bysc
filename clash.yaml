@@ -6,758 +6,164 @@ ipv6: false
 external-controller: 127.0.0.1:9090
 secret: ''
 unified-delay: true
+profile:
+  store-selected: true
 proxies:
-- name: 🇭🇰HK_1|4.2MB/s
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
-- name: NL_speednode_0049
-  password: 'null'
+- name: 韩国 150-300ms c33a3f
+  type: hysteria2
+  server: 43.202.1.179
   port: 443
-  server: 185.140.209.235
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  sni: www.bing.com
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: C🟠🇺🇸hos[🤖💬📺🎵]_dokng.com_ab81c59f
-  network: ws
-  port: 58739
-  server: x.wee.zategoo.top
-  tls: true
-  type: vmess
-  uuid: fc39f456-f375-4b6d-bcfc-9b478b500615
-  ws-opts:
-    path: /resource
-  x-toolall-mihomo: true
-- name: 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #5'
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
+  fingerprint: 896186feb20cb7403187a45ff3bd5ddc8bfbdd419d779d55d786189d36731a69
+- name: 意大利 150-300ms b4e873
+  server: 179.43.176.213
+  port: 20457
   type: vless
+  uuid: 6b2724c5-f87b-45d3-b357-39a592fc6f43
   udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: NL_speednode_0068
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
   tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_10|2.1MB/s
-  password: 'null'
-  port: 9002
-  server: 158.173.154.2
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0052
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: DK_speednode_0010
-  port: 9002
-  server: 158.173.154.3
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0113
-  port: 9002
-  server: 193.176.84.38
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: NL_speednode_0059
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: NL_speednode_0055
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0099
-  password: None
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0085
-  port: 9002
-  server: 193.176.84.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0086
-  password: 'null'
-  port: 9002
-  server: 193.176.84.40
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: RO_speednode_0079
-  password: None
-  port: 9002
-  server: 193.176.84.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0090
-  port: 9002
-  server: 193.176.84.32
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0011
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0096
-  password: 'null'
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: RO_speednode_0076
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_1826|587KB/s|R002-260618 [ca249da8d4d7]
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  sub_tag: R002-260618
-  type: http
-  username: fQ67Dpe5dU
-  udp: true
-- name: NL_speednode_0053
-  password: 'null'
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: ❓Other_1|1.8MB/s
-  persistent-keepalive: '5'
-  port: 4500
-  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 125
-  - 168
-  - 120
-  server: 162.159.192.7
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- name: RO_speednode_0075
-  port: 9002
-  server: 193.176.84.35
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹IT_1|2.4MB/s
-  port: 1270
-  server: 185.164.175.80
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_4|1.3MB/s
-  persistent-keepalive: '5'
-  port: 2408
-  private-key: GGdi0j+S7ypUOCm+Rj/h5R3ifRHRyQHcKkK8rZeE+Ho=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 247
-  - 153
-  - 203
-  server: 162.159.192.6
-  type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '5'
-  wnoisedelay: '5'
-  wpayloadsize: 40-90
-- name: '@monix_shop8 🌁'
-  type: vmess
-  server: 154.47.19.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: NL_speednode_0061
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: '@VPsave-14'
-  type: trojan
-  server: tyy129.magiclampcloud.com
-  port: 59443
-  password: 35d0b407d742f02e3aceaa9c28f60e15
-  skip-cert-verify: true
-  sni: tyy129.magiclampcloud.com
-- name: DK_speednode_0012
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: RO_speednode_0105
-  password: None
-  port: 9002
-  server: 193.176.84.16
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: RO_speednode_0093
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_2180|7.4MB/s|R002-260618 [c3dbb088df2e]
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_52|4.1MB/s|R002-260618 [5385a051842e]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
-  port: 9002
-  server: 193.176.84.25
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]
-  password: ''
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸US_454|8.3MB/s|R002-260618 [81fd24a10fa2]
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇺🇸US_2375|8.6MB/s|Z001-260618 [29360eefd183]
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_263|5.2MB/s|R002-260618 [7f896f6e4192]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: 🇺🇸US_2182|6.3MB/s|R002-260618 [b7b2d2d4c08c]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.218
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹IT_6|3.2MB/s
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇭CH_50|514KB/s|B007-260618 [e55349ab48f8]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.194
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_444|8.0MB/s|R002-260618 [bb440755d999]
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 新西兰 001
-  type: vmess
-  network: tcp
-  server: 202.50.253.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  delay: 1991
-- name: 🇺🇸US_2354|6.9MB/s|Z001-260618 [a5c158df794d]
-  port: 9002
-  server: 138.199.35.203
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_185|8.4MB/s|R002-260618 [6e8a0676eb8f]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_366cf99d
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.179.3
-  type: ss
-- name: 🇩🇪 德国 | DEU 10
-  server: 47.87.184.48
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_61e65007
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.57.43
-  type: ss
-- name: 🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]
-  password: ''
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]
-  password: 'null'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
-- name: ProxyPool | 🇺🇸 美国 | USA 6
-  server: 95.181.173.109
-  port: 443
-  type: vless
-  uuid: 9a0080f8-1ee8-4dac-2cbd-7e9e0441a5bd
-  tls: true
+  servername: www.tecno2.it
   reality-opts:
-    public-key: OoZvP3VRjc4o8yxMoFszHNQ9nc5g6cjPmUSDAPcIZn4
-    short-id: 32393ff7e17c071e
-  servername: cloudflare.com
+    public-key: QIuyw9c1asHUmRifG-GA18qPpAJv8cYN3gybffkt0z0
+    short-id: ce3f59b1ba784979
+    support-x25519mlkem768: true
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /manifest/app
-    host: cloudflare.com
-  udp: true
-- type: vless
-  server: 132.243.65.220
-  port: 8443
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  packet-encoding: none
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  name: 爱沙尼亚_哈尔尤县_01
-- cipher: 2022-blake3-chacha20-poly1305
-  name: D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_fbf38ae4
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.200
-  type: ss
-- name: 🇮🇹 意大利 | ITA 4-2
-  server: bl2-mwscloud.msemse.ru
-  port: 443
+    path: /f2d4ce5dd8f8
+    host: www.tecno2.it
+    mode: auto
+- name: 意大利 150-300ms 9f17bb
+  server: pnldir.connectads.ir
+  port: 2054
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE
+    short-id: c3d4e5f6
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+- name: 德国 150-300ms 880df2
+  type: ss
+  server: 3.79.234.108
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 土耳其 150-300ms 9146a1
+  server: 31.58.191.73
+  port: 8443
+  type: vless
+  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
+  udp: true
   tls: true
   flow: xtls-rprx-vision
+  servername: tr.jokervpn.space
   reality-opts:
-    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
-    short-id: 165392389d994467
-  servername: bl2-mwscloud.msemse.ru
-  client-fingerprint: firefox
+    public-key: fooDTPd2IJfplXs9JmEL-7gTSlk-CJfctsHV1307Wz0
+    short-id: 97eb99ffca4d116b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
   network: tcp
-  udp: true
-- name: '@ᴛᴏᴏᴛꜰꜰᴀʀᴀɴɢɪ🍓'
-  type: ss
-  server: 47.87.185.104
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-- name: U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  type: http
-  username: qT46DZLv
-- name: 🇩🇪 德国 | DEU 10-2
-  server: 47.245.174.186
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: U⚪🏳️ukn[🔮🧩🎵🎮]_dokng.com_643c617d
-  obfs: salamander
-  obfs-password: sk5qeik477no18ep
-  password: vhujj2s8lhdqi0i5
-  port: 43474
-  server: 149.104.3.16
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-  x-toolall-mihomo: true
-- type: vless
-  server: 164.37.224.249
-  port: 443
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  packet-encoding: none
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  client-fingerprint: qq
-  servername: 80cb66x.nl13.h1clayd.click
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
-  name: 荷兰_林堡省_01_3
 proxy-groups:
-- name: PROXY
+- name: 手动选择
   type: select
   proxies:
-  - AUTO
-  - 🇭🇰HK_1|4.2MB/s
-  - NL_speednode_0049
-  - C🟠🇺🇸hos[🤖💬📺🎵]_dokng.com_ab81c59f
-  - 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
-  - '🇩🇪 德国 | DEU #5'
-  - NL_speednode_0068
-  - 🇩🇪DE_10|2.1MB/s
-  - FR_speednode_0016
-  - NL_speednode_0052
-  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
-  - DK_speednode_0010
-  - RO_speednode_0113
-  - NL_speednode_0059
-  - NL_speednode_0055
-  - RO_speednode_0099
-  - RO_speednode_0085
-  - RO_speednode_0086
-  - RO_speednode_0079
-  - RO_speednode_0090
-  - DK_speednode_0011
-  - RO_speednode_0096
-  - RO_speednode_0076
-  - 🇺🇸US_1826|587KB/s|R002-260618 [ca249da8d4d7]
-  - NL_speednode_0053
-  - ❓Other_1|1.8MB/s
-  - RO_speednode_0075
-  - 🇮🇹IT_1|2.4MB/s
-  - 🇨🇳CN_4|1.3MB/s
-  - '@monix_shop8 🌁'
-  - NL_speednode_0061
-  - '@VPsave-14'
-  - DK_speednode_0012
-  - 🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]
-  - RO_speednode_0105
-  - RO_speednode_0093
-  - 🇺🇸US_2180|7.4MB/s|R002-260618 [c3dbb088df2e]
-  - 🇺🇸US_52|4.1MB/s|R002-260618 [5385a051842e]
-  - 🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
-  - 🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]
-  - 🇺🇸US_454|8.3MB/s|R002-260618 [81fd24a10fa2]
-  - 🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]
-  - 🇺🇸US_2375|8.6MB/s|Z001-260618 [29360eefd183]
-  - 🇺🇸US_263|5.2MB/s|R002-260618 [7f896f6e4192]
-  - 🇺🇸US_2182|6.3MB/s|R002-260618 [b7b2d2d4c08c]
-  - 🇮🇹IT_6|3.2MB/s
-  - 🇨🇭CH_50|514KB/s|B007-260618 [e55349ab48f8]
-  - 🇺🇸US_444|8.0MB/s|R002-260618 [bb440755d999]
-  - 新西兰 001
-  - 🇺🇸US_2354|6.9MB/s|Z001-260618 [a5c158df794d]
-  - 🇺🇸US_185|8.4MB/s|R002-260618 [6e8a0676eb8f]
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_366cf99d
-  - 🇩🇪 德国 | DEU 10
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_61e65007
-  - 🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]
-  - 🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]
-  - ProxyPool | 🇺🇸 美国 | USA 6
-  - 爱沙尼亚_哈尔尤县_01
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_fbf38ae4
-  - 🇮🇹 意大利 | ITA 4-2
-  - '@ᴛᴏᴏᴛꜰꜰᴀʀᴀɴɢɪ🍓'
-  - U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  - 🇩🇪 德国 | DEU 10-2
-  - U⚪🏳️ukn[🔮🧩🎵🎮]_dokng.com_643c617d
-  - 荷兰_林堡省_01_3
-- name: AUTO
+  - 自动选择
+  - 韩国
+  - 意大利
+  - 德国
+  - 土耳其
+- name: 自动选择
   type: url-test
-  url: http://cp.cloudflare.com/generate_204
+  url: https://www.google.com/generate_204
+  expected-status: '204'
   interval: 300
   tolerance: 50
+  lazy: true
+  max-failed-times: 2
+  timeout: 5000
   proxies:
-  - 🇭🇰HK_1|4.2MB/s
-  - NL_speednode_0049
-  - C🟠🇺🇸hos[🤖💬📺🎵]_dokng.com_ab81c59f
-  - 🇺🇸US_374|5.3MB/s|K001-260618 [b2de528b4ce5]
-  - '🇩🇪 德国 | DEU #5'
-  - NL_speednode_0068
-  - 🇩🇪DE_10|2.1MB/s
-  - FR_speednode_0016
-  - NL_speednode_0052
-  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
-  - DK_speednode_0010
-  - RO_speednode_0113
-  - NL_speednode_0059
-  - NL_speednode_0055
-  - RO_speednode_0099
-  - RO_speednode_0085
-  - RO_speednode_0086
-  - RO_speednode_0079
-  - RO_speednode_0090
-  - DK_speednode_0011
-  - RO_speednode_0096
-  - RO_speednode_0076
-  - 🇺🇸US_1826|587KB/s|R002-260618 [ca249da8d4d7]
-  - NL_speednode_0053
-  - ❓Other_1|1.8MB/s
-  - RO_speednode_0075
-  - 🇮🇹IT_1|2.4MB/s
-  - 🇨🇳CN_4|1.3MB/s
-  - '@monix_shop8 🌁'
-  - NL_speednode_0061
-  - '@VPsave-14'
-  - DK_speednode_0012
-  - 🇺🇸US_420|6.2MB/s|R002-260618 [57beb1e2a7df]
-  - RO_speednode_0105
-  - RO_speednode_0093
-  - 🇺🇸US_2180|7.4MB/s|R002-260618 [c3dbb088df2e]
-  - 🇺🇸US_52|4.1MB/s|R002-260618 [5385a051842e]
-  - 🇺🇸US_370|5.1MB/s|R002-260618 [39054f90cbcc]
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_49894881
-  - 🇺🇸US_334|8.3MB/s|R002-260618 [186ca94b5f4d]
-  - 🇺🇸US_454|8.3MB/s|R002-260618 [81fd24a10fa2]
-  - 🇺🇸US_147|4.3MB/s|R002-260618 [9337b5308008]
-  - 🇺🇸US_2375|8.6MB/s|Z001-260618 [29360eefd183]
-  - 🇺🇸US_263|5.2MB/s|R002-260618 [7f896f6e4192]
-  - 🇺🇸US_2182|6.3MB/s|R002-260618 [b7b2d2d4c08c]
-  - 🇮🇹IT_6|3.2MB/s
-  - 🇨🇭CH_50|514KB/s|B007-260618 [e55349ab48f8]
-  - 🇺🇸US_444|8.0MB/s|R002-260618 [bb440755d999]
-  - 新西兰 001
-  - 🇺🇸US_2354|6.9MB/s|Z001-260618 [a5c158df794d]
-  - 🇺🇸US_185|8.4MB/s|R002-260618 [6e8a0676eb8f]
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_366cf99d
-  - 🇩🇪 德国 | DEU 10
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_61e65007
-  - 🇺🇸US_422|10.3MB/s|R002-260618 [3292f45e48e5]
-  - 🇺🇸US_371|9.5MB/s|R002-260618 [2031b741041b]
-  - ProxyPool | 🇺🇸 美国 | USA 6
-  - 爱沙尼亚_哈尔尤县_01
-  - D🔴🇩🇪mob[🤖💬🔮🧩]_dokng.com_fbf38ae4
-  - 🇮🇹 意大利 | ITA 4-2
-  - '@ᴛᴏᴏᴛꜰꜰᴀʀᴀɴɢɪ🍓'
-  - U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  - 🇩🇪 德国 | DEU 10-2
-  - U⚪🏳️ukn[🔮🧩🎵🎮]_dokng.com_643c617d
-  - 荷兰_林堡省_01_3
+  - 韩国 150-300ms c33a3f
+  - 意大利 150-300ms b4e873
+  - 意大利 150-300ms 9f17bb
+  - 德国 150-300ms 880df2
+  - 土耳其 150-300ms 9146a1
+- name: 韩国
+  type: select
+  proxies:
+  - 自动切换 · 韩国
+  - 韩国 150-300ms c33a3f
+- name: 自动切换 · 韩国
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 韩国 150-300ms c33a3f
+- name: 意大利
+  type: select
+  proxies:
+  - 自动切换 · 意大利
+  - 意大利 150-300ms b4e873
+  - 意大利 150-300ms 9f17bb
+- name: 自动切换 · 意大利
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 意大利 150-300ms b4e873
+  - 意大利 150-300ms 9f17bb
+- name: 德国
+  type: select
+  proxies:
+  - 自动切换 · 德国
+  - 德国 150-300ms 880df2
+- name: 自动切换 · 德国
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 德国 150-300ms 880df2
+- name: 土耳其
+  type: select
+  proxies:
+  - 自动切换 · 土耳其
+  - 土耳其 150-300ms 9146a1
+- name: 自动切换 · 土耳其
+  type: fallback
+  url: https://www.google.com/generate_204
+  expected-status: '204'
+  interval: 120
+  timeout: 5000
+  lazy: true
+  max-failed-times: 2
+  hidden: true
+  proxies:
+  - 土耳其 150-300ms 9146a1
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
 - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
-- MATCH,PROXY
+- MATCH,手动选择
