@@ -13,4 +13,13 @@ https://share.feijipan.com/s/7UAZNwiw
 
 clash地址：
 
+- [https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)
+
+
+
+
+个人主页：
+
+- [https://lemonnova.github.io/free-clash-nodes/#subscriptions](https://lemonnova.github.io/free-clash-nodes/#subscriptions)
+
 
