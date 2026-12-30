@@ -15,6 +15,7 @@ clash地址：
 
 - [https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)
 - [https://raw.githubusercontent.com/muxiaobai/bysc/main/clash.yaml](https://raw.githubusercontent.com/muxiaobai/bysc/main/clash.yaml)
+- [https://muxiaobai.github.io/bysc/clash.yaml](https://muxiaobai.github.io/bysc/clash.yaml)
 
 
 
