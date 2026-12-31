@@ -9,215 +9,141 @@ unified-delay: true
 profile:
   store-selected: true
 proxies:
-- name: 香港 <150ms fe7762
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
-- name: 新加坡 <150ms 5e7934
-  type: ss
-  server: 54.169.218.8
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
-- name: 日本 150-300ms 9bf4f4
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  type: socks5
-  username: x0dM1dTw
-- name: 波兰 150-300ms 8ee20e
-  server: pola.amanservice.online
+- type: anytls
+  name: 香港 <150ms 2bdc37
+  server: 5641sdds.df6h451rh.xin
   port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 日本 <150ms a550d5
   type: vless
-  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
-  udp: true
+  server: 45.192.207.238
+  port: 443
+  uuid: c959f936-9291-408d-b3ae-7760044ab902
+  tls: true
+  reality-opts:
+    public-key: 5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA
+    short-id: dbd6ddd1a25499d4
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 美国 150-300ms a093f3
+  type: vless
+  server: 156.238.231.248
+  port: 443
+  uuid: 7ce6f3d9-7925-4f73-a955-1c8237132a10
   flow: xtls-rprx-vision
   tls: true
-  servername: pola.amanservice.online
   reality-opts:
-    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
-    short-id: ''
+    public-key: x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw
+    short-id: b6ef5cbb70fb4d13
+  servername: www.adobe.com
+  client-fingerprint: firefox
+- name: 美国 150-300ms c8cce3
+  type: vless
+  server: 64.83.63.197
+  port: 443
+  uuid: 0cca468f-92af-47a0-a162-46a13b5ad70e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9wSmlhxhO-PZH5s92MEzlHg_eC328dK1rNE6nuFUvlQ
+    short-id: e82ff743
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+- name: 美国 150-300ms 85b7b9
+  type: vless
+  server: 198.84.90.186
+  port: 443
+  uuid: 80ee2132-34eb-4dde-a428-ffc77277bf74
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aZvi3-uL1HORCpAF1Pt1ff-aVOlPg-i7jLgv51fyLDc
+    short-id: 341e3ede
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 英国 300-500ms 77058a
+  type: ss
+  server: 146.19.130.115
+  port: 8500
+  cipher: 2022-blake3-aes-256-gcm
+  password: BQE5ltlpYvuXb1lYBXoJzI5nrlswVAMbNMNkIETJOiE=:84/frH/j6t7lawrY7RX8LbHDEOCm/UOZ/6XK72S5CGQ=
+- name: 波兰 300-500ms d2f26c
+  server: 95.85.253.199
+  port: 443
+  type: vless
+  uuid: 180f01b2-629a-475b-ac36-080e0155b44a
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: lt.recloud.top
+  reality-opts:
+    public-key: zli_pfX8mw7Eiu2w7EjQ8IYQ1oVcTWxPZRmGJ_Fhals
+    short-id: 295cbd241c
     support-x25519mlkem768: true
   client-fingerprint: chrome
-- name: 罗马尼亚 150-300ms 3dfa7b
-  password: None
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚 150-300ms 66b375
-  password: None
-  port: 9002
-  server: 193.176.84.34
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 瑞典 150-300ms ae3ae5
-  server: 82.41.162.192
-  port: 443
+  network: tcp
+- name: 美国 300-500ms 5e4537
   type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  tls: true
+  server: 47.77.194.87
+  port: 443
+  uuid: 330c5b48-03e8-4d84-b7eb-4b08d2753d11
   flow: xtls-rprx-vision
+  tls: true
   reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
-  servername: ad3b88t.se5.h1clayd.shop
+    public-key: oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E
+    short-id: b09a2f4d1f4e72c9
+  servername: www.cloudflare.com
   client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 新加坡 150-300ms 04a733
+- name: 美国 300-500ms 4f63ea
+  type: vless
+  server: 129.153.122.50
   port: 443
-  server: 154.26.138.244
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国 150-300ms d2cc79
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  sub_tag: B007-260618
-  type: socks5
-  username: JzufiJ62
-  udp: true
-- name: 法国 150-300ms 8b494a
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.99
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 丹麦 150-300ms 292180
-  type: vless
-  server: ggggoods.brand-netprime.com
-  port: 17197
-  uuid: 09599649-4ba3-44b2-8ab7-05079a4add13
-  tls: true
-  servername: b5.dl-netprime.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws-tls
-    headers:
-      Host: b5.dl-netprime.com
-- name: 爱沙尼亚 150-300ms 97c771
-  server: 31.77.30.236
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: 爱沙尼亚 150-300ms 5dd469
-  server: 31.77.30.239
-  port: 8443
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee1.relayhub.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
-- name: 罗马尼亚 150-300ms a57edd
-  port: 9002
-  server: 193.176.84.22
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- type: vless
-  server: 50.7.41.78
-  port: 443
-  udp: true
-  uuid: b8268b48-dc57-44b7-9c27-c1baa65329af
-  packet-encoding: none
-  tls: true
-  reality-opts:
-    public-key: 7eBcYafWQgihIs2N94IwsLESV3GKZvS-ODPduBx5mAM
-    short-id: b89bbfb5ea84da89
-  client-fingerprint: chrome
-  servername: cloudflarestatus.com
-  network: xhttp
-  xhttp-opts:
-    path: /account/verify
-    host: cloudflarestatus.com
-  name: 荷兰 300-500ms 1f7624
-- name: 芬兰 300-500ms cd59f8
-  server: 144.31.150.19
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  tls: true
+  uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
   flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 德国 300-500ms f2305c
-  server: 47.87.181.176
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  udp: true
-- name: 波兰 300-500ms 706815
-  server: 177.202.71.170
-  port: 443
-  type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
   tls: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  servername: plcdn-a1.msemse.ru
+    public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
+    short-id: d38c896e2b8f946d
+  servername: www.microsoft.com
   client-fingerprint: firefox
-  network: tcp
-  udp: true
+- name: 美国 300-500ms fc37d3
+  type: vless
+  server: 104.223.52.48
+  port: 443
+  uuid: 609ee193-b8ad-42d8-8bb3-e011ccbcc0e8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: QOUPmCWkpORoQ6WGK2m5XLlRbhmKGuCNS2TIv6N-Z0E
+    short-id: fcc9b3b6e6b37ae2
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 美国 300-500ms 439b16
+  type: vless
+  server: 47.77.216.98
+  port: 443
+  uuid: 00000000-0000-0000-0000-000000000000
+  tls: true
+  reality-opts:
+    public-key: gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs
+    short-id: 6855792d0b9093d4
+  servername: www.bing.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: 手动选择
   type: select
   proxies:
   - 自动选择
   - 香港
-  - 新加坡
   - 日本
-  - 波兰
-  - 罗马尼亚
-  - 瑞典
   - 美国
-  - 法国
-  - 丹麦
-  - 爱沙尼亚
-  - 荷兰
-  - 芬兰
-  - 德国
+  - 英国
+  - 波兰
 - name: 自动选择
   type: url-test
   url: https://www.google.com/generate_204
@@ -228,29 +154,22 @@ proxy-groups:
   max-failed-times: 2
   timeout: 5000
   proxies:
-  - 香港 <150ms fe7762
-  - 新加坡 <150ms 5e7934
-  - 日本 150-300ms 9bf4f4
-  - 波兰 150-300ms 8ee20e
-  - 罗马尼亚 150-300ms 3dfa7b
-  - 罗马尼亚 150-300ms 66b375
-  - 瑞典 150-300ms ae3ae5
-  - 新加坡 150-300ms 04a733
-  - 美国 150-300ms d2cc79
-  - 法国 150-300ms 8b494a
-  - 丹麦 150-300ms 292180
-  - 爱沙尼亚 150-300ms 97c771
-  - 爱沙尼亚 150-300ms 5dd469
-  - 罗马尼亚 150-300ms a57edd
-  - 荷兰 300-500ms 1f7624
-  - 芬兰 300-500ms cd59f8
-  - 德国 300-500ms f2305c
-  - 波兰 300-500ms 706815
+  - 香港 <150ms 2bdc37
+  - 日本 <150ms a550d5
+  - 美国 150-300ms a093f3
+  - 美国 150-300ms c8cce3
+  - 美国 150-300ms 85b7b9
+  - 英国 300-500ms 77058a
+  - 波兰 300-500ms d2f26c
+  - 美国 300-500ms 5e4537
+  - 美国 300-500ms 4f63ea
+  - 美国 300-500ms fc37d3
+  - 美国 300-500ms 439b16
 - name: 香港
   type: select
   proxies:
   - 自动切换 · 香港
-  - 香港 <150ms fe7762
+  - 香港 <150ms 2bdc37
 - name: 自动切换 · 香港
   type: fallback
   url: https://www.google.com/generate_204
@@ -261,30 +180,12 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 香港 <150ms fe7762
-- name: 新加坡
-  type: select
-  proxies:
-  - 自动切换 · 新加坡
-  - 新加坡 <150ms 5e7934
-  - 新加坡 150-300ms 04a733
-- name: 自动切换 · 新加坡
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 新加坡 <150ms 5e7934
-  - 新加坡 150-300ms 04a733
+  - 香港 <150ms 2bdc37
 - name: 日本
   type: select
   proxies:
   - 自动切换 · 日本
-  - 日本 150-300ms 9bf4f4
+  - 日本 <150ms a550d5
 - name: 自动切换 · 日本
   type: fallback
   url: https://www.google.com/generate_204
@@ -295,66 +196,18 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 日本 150-300ms 9bf4f4
-- name: 波兰
-  type: select
-  proxies:
-  - 自动切换 · 波兰
-  - 波兰 150-300ms 8ee20e
-  - 波兰 300-500ms 706815
-- name: 自动切换 · 波兰
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 波兰 150-300ms 8ee20e
-  - 波兰 300-500ms 706815
-- name: 罗马尼亚
-  type: select
-  proxies:
-  - 自动切换 · 罗马尼亚
-  - 罗马尼亚 150-300ms 3dfa7b
-  - 罗马尼亚 150-300ms 66b375
-  - 罗马尼亚 150-300ms a57edd
-- name: 自动切换 · 罗马尼亚
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 罗马尼亚 150-300ms 3dfa7b
-  - 罗马尼亚 150-300ms 66b375
-  - 罗马尼亚 150-300ms a57edd
-- name: 瑞典
-  type: select
-  proxies:
-  - 自动切换 · 瑞典
-  - 瑞典 150-300ms ae3ae5
-- name: 自动切换 · 瑞典
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 瑞典 150-300ms ae3ae5
+  - 日本 <150ms a550d5
 - name: 美国
   type: select
   proxies:
   - 自动切换 · 美国
-  - 美国 150-300ms d2cc79
+  - 美国 150-300ms a093f3
+  - 美国 150-300ms c8cce3
+  - 美国 150-300ms 85b7b9
+  - 美国 300-500ms 5e4537
+  - 美国 300-500ms 4f63ea
+  - 美国 300-500ms fc37d3
+  - 美国 300-500ms 439b16
 - name: 自动切换 · 美国
   type: fallback
   url: https://www.google.com/generate_204
@@ -365,13 +218,19 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 美国 150-300ms d2cc79
-- name: 法国
+  - 美国 150-300ms a093f3
+  - 美国 150-300ms c8cce3
+  - 美国 150-300ms 85b7b9
+  - 美国 300-500ms 5e4537
+  - 美国 300-500ms 4f63ea
+  - 美国 300-500ms fc37d3
+  - 美国 300-500ms 439b16
+- name: 英国
   type: select
   proxies:
-  - 自动切换 · 法国
-  - 法国 150-300ms 8b494a
-- name: 自动切换 · 法国
+  - 自动切换 · 英国
+  - 英国 300-500ms 77058a
+- name: 自动切换 · 英国
   type: fallback
   url: https://www.google.com/generate_204
   expected-status: '204'
@@ -381,13 +240,13 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 法国 150-300ms 8b494a
-- name: 丹麦
+  - 英国 300-500ms 77058a
+- name: 波兰
   type: select
   proxies:
-  - 自动切换 · 丹麦
-  - 丹麦 150-300ms 292180
-- name: 自动切换 · 丹麦
+  - 自动切换 · 波兰
+  - 波兰 300-500ms d2f26c
+- name: 自动切换 · 波兰
   type: fallback
   url: https://www.google.com/generate_204
   expected-status: '204'
@@ -397,73 +256,7 @@ proxy-groups:
   max-failed-times: 2
   hidden: true
   proxies:
-  - 丹麦 150-300ms 292180
-- name: 爱沙尼亚
-  type: select
-  proxies:
-  - 自动切换 · 爱沙尼亚
-  - 爱沙尼亚 150-300ms 97c771
-  - 爱沙尼亚 150-300ms 5dd469
-- name: 自动切换 · 爱沙尼亚
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 爱沙尼亚 150-300ms 97c771
-  - 爱沙尼亚 150-300ms 5dd469
-- name: 荷兰
-  type: select
-  proxies:
-  - 自动切换 · 荷兰
-  - 荷兰 300-500ms 1f7624
-- name: 自动切换 · 荷兰
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 荷兰 300-500ms 1f7624
-- name: 芬兰
-  type: select
-  proxies:
-  - 自动切换 · 芬兰
-  - 芬兰 300-500ms cd59f8
-- name: 自动切换 · 芬兰
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 芬兰 300-500ms cd59f8
-- name: 德国
-  type: select
-  proxies:
-  - 自动切换 · 德国
-  - 德国 300-500ms f2305c
-- name: 自动切换 · 德国
-  type: fallback
-  url: https://www.google.com/generate_204
-  expected-status: '204'
-  interval: 120
-  timeout: 5000
-  lazy: true
-  max-failed-times: 2
-  hidden: true
-  proxies:
-  - 德国 300-500ms f2305c
+  - 波兰 300-500ms d2f26c
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
